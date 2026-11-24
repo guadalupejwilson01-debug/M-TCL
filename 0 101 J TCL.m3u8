@@ -9,24 +9,26 @@ https://jmp2.uk/plex-608049aefa2b8ae93c2c3a63-63489eff90b96ef5e0eb3282.m3u8
 https://jmp2.uk/stvp-ESBC2700002LO
 #EXTINF:-1 group-title="011" tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2025/03/11112136/waipu-Stingray.jpg" ,*MOVIE MUSIC
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="011" tvg-id="6385e82900ab2e000768a058" tvg-name="Pluto TV Western" tvg-logo="https://images.pluto.tv/channels/6385e82900ab2e000768a058/colorLogoPNG.png" ,*Western 1
+#EXTINF:-1 group-title="011" tvg-id="6385e82900ab2e000768a058" tvg-name="Pluto TV Western" tvg-logo="https://images.pluto.tv/channels/6385e82900ab2e000768a058/colorLogoPNG.png" ,*Western 01
 https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8
-#EXTINF:-1 group-title="011" tvg-id="*Western 2" tvg-name="*Western 2" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300005G7_20251111T011930SQUARE.png" ,*Western 2
+#EXTINF:-1 group-title="011" tvg-id="*Western 2" tvg-name="*Western 2" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300005G7_20251111T011930SQUARE.png" ,*Western 02
 https://jmp2.uk/stvp-ES2300005G7
-#EXTINF:-1 group-title="011" tvg-id="*Western 3" tvg-name="*Western 3" ,*Western 3
+#EXTINF:-1 group-title="011" tvg-id="*Western 3" tvg-name="*Western 3" ,*Western 03
 http://38.190.100.202:8000/play/a06f/index.m3u8
-#EXTINF:-1 group-title="011" tvg-id="*Western 4" tvg-name="*Western 4" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR24kOmnDjALZzm7IJAGYHIotW6-iohk8F314bB2EdEWqi3rbSdq-_yIDk&s=10" ,*Western 4
+#EXTINF:-1 group-title="011" tvg-id="*Western 4" tvg-name="*Western 4" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR24kOmnDjALZzm7IJAGYHIotW6-iohk8F314bB2EdEWqi3rbSdq-_yIDk&s=10" ,*Western 04
 http://38.210.105.10:8000/play/a0bn/index.m3u8
-#EXTINF:-1 group-title="011" tvg-id="*Western 5" tvg-name="*Western 5" ,*Western 5
+#EXTINF:-1 group-title="011" tvg-id="*Western 5" tvg-name="*Western 5" ,*Western 05
 http://38.7.195.44:8000/play/a0bt
-#EXTINF:-1 group-title="011" tvg-id="*Western 6" tvg-name="*Western 6" tvg-logo="https://fmh.la/img/logo_farwest.png" ,*Western 6
+#EXTINF:-1 group-title="011" tvg-id="*Western 6" tvg-name="*Western 6" tvg-logo="https://fmh.la/img/logo_farwest.png" ,*Western 06
 http://201.186.41.99:8001/play/a06l/index.m3u8
-#EXTINF:-1 group-title="011" tvg-id="*Western 7" tvg-name="*Western 7" tvg-logo="https://amcnetworks.es/wp-content/uploads/2026/02/AMCWESTERN_COLOR-1.png" ,*Western 7
+#EXTINF:-1 group-title="011" tvg-id="*Western 7" tvg-name="*Western 7" tvg-logo="https://amcnetworks.es/wp-content/uploads/2026/02/AMCWESTERN_COLOR-1.png" ,*Western 07
 http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/1296814.ts
-#EXTINF:-1 group-title="011" tvg-id="*Western 8" tvg-name="*Western 8" ,*Western 8
+#EXTINF:-1 group-title="011" tvg-id="*Western 8" tvg-name="*Western 8" ,*Western 08
 http://190.108.93.156:1234/play/nbyt/index.m3u8
-#EXTINF:-1 group-title="011" tvg-id="*Western 9" tvg-name="*Western 9" ,*Western 9
-http://200.123.40.1:8000/play/a05w/index.m3u8
+#EXTINF:-1 group-title="011" tvg-id="*Western 9" tvg-name="*Western 9" ,*Western 09
+http://216.244.158.194:8000/play/a0tj/index.m3u8
+#EXTINF:-1 group-title="011" tvg-id="*Western 10" tvg-name="*Western 10" ,*Western 10
+http://216.244.158.194:8000/play/a0ux/index.m3u8
 #EXTINF:-1 group-title="011" ,+Anime Animash HD
 http://38.7.195.44:8000/play/a0ce
 #EXTINF:-1 group-title="011" tvg-logo="https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-HD-Image.png" ,+Anime Anime2
@@ -51,16 +53,12 @@ https://lbgo.bozztv.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/playlist
 https://lbgo.bozztv.com/ssh101/ssh101/totorohd/playlist.m3u8
 #EXTINF:-1 group-title="011" ,- Alien  24°7
 http://premiumplay.site:8080/live/CristianJimenez/Vh26mPJsgT/42064.ts
-#EXTINF:-1 group-title="011" tvg-name="Bonanza" tvg-logo="http://127.0.0.1/" ,- Bonanza 24°7
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252452
 #EXTINF:-1 group-title="011" ,- Depredador 24°7
 http://liontv.es:8080/RobertoArce/pZbSDnRqam/1383572
 #EXTINF:-1 group-title="011" tvg-logo="https://static.wikia.nocookie.net/house/images/e/e5/House%2C_M.D._Season_7.jpg/revision/latest?cb=20251009033345" ,- Dr. House 24°7
 https://183.giatvcdn.com/giatvplayout7/giatv-211979/playlist.m3u8
 #EXTINF:-1 group-title="011" tvg-name="24/7 | EL GRAN CHAPARRAL ⭐️" tvg-logo="http://2.bp.blogspot.com/_7-NlknExAYo/TMrLkFFgmAI/AAAAAAAAIUQ/F7DcyMwnxfQ/s1600/HC%2520GRAPHIC.jpg" ,- El Gran Chaparral 24°7 Op1
 http://xdplus.site:8880/live/NHWSZ/YVKFH/217386.ts
-#EXTINF:-1 group-title="011" tvg-name="ElGranChaparral" tvg-logo="http://127.0.0.1/" ,- El Gran Chaparral 24°7 Op2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252472
 #EXTINF:-1 group-title="011" tvg-name="El Mentalista  24/7" tvg-logo="https://i.postimg.cc/9f3PyRQk/MV5BMTgw-ZWU1MWEt-Mz-U3ZC00ZGE4LTlh-Zm-Mt-Mm-Zk-Nj-Aw-NWFh-MDU3Xk-Ey-Xk-Fqc-Gc-V1-FMjpg-UX1000.jpg" ,- El Mentalista  24/7
 https://weibplus.is/live/ArguedasJuan34/VCp8GFFeJ5/737505.ts
 #EXTINF:-1 group-title="011" tvg-name="24/7 | EL ZORRO 1957 ⭐️" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a1/Zorro_1957_show_logo.jpg" ,- El Zorro (1957) 24°7
@@ -85,8 +83,6 @@ http://promas.lat:2082/CHRISTIAN1/MARCECALA/49650
 https://nousplayer.io:443/channel/soytrico/lolita214/1240984.ts
 #EXTINF:-1 group-title="011" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled/revision/latest/scale-to-width-down/284?cb=20200225033448&path-prefix=es" ,- Marvel HD 1
 http://premiumplay.site:8080/live/CristianJimenez/Vh26mPJsgT/13433.ts
-#EXTINF:-1 group-title="011" tvg-name="PELICULAS MARVEL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled/revision/latest/scale-to-width-down/284?cb=20200225033448&path-prefix=es" ,- Marvel HD 2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/258053
 #EXTINF:-1 group-title="011" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled/revision/latest/scale-to-width-down/284?cb=20200225033448&path-prefix=es" ,- Marvel HD 3
 http://m3u.tvcluboficial.com/free/oct/oct/177.m3u8
 #EXTINF:-1 group-title="011" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled/revision/latest/scale-to-width-down/284?cb=20200225033448&path-prefix=es" ,- Marvel STUDIO 1
@@ -161,16 +157,10 @@ https://jmp2.uk/plu-5f230e416b68ff00075b0139.m3u8
 https://jmp2.uk/plu-66ba53cda4ee2700083fac09.m3u8
 #EXTINF:-1 group-title="011" tvg-name="Etc TV" tvg-logo="https://i.postimg.cc/zBjGz3dQ/Logoetctv.png" ,Etc TV HD
 http://190.60.39.221:8000/play/a05m
-#EXTINF:-1 group-title="011" tvg-name="N3N4" tvg-logo="http://127.0.0.1/" ,N3N4
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252480
-#EXTINF:-1 group-title="011" tvg-name="PoneAFrancella" tvg-logo="http://127.0.0.1/" ,PoneAFrancella
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252482
 #EXTINF:-1 group-title="011" tvg-logo="https://image.roku.com/developer_channels/prod/0560cd3757ba28d0525e524fe0d98c1b95721c5ecf5fda464eba3084eeed7f36.png" ,Red Bull Tv Op1
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1 group-title="011" ,Red Bull Tv Op2
 http://190.110.96.238:8000/play/a061/index.m3u8
-#EXTINF:-1 group-title="011" tvg-name="RickyMorty" tvg-logo="http://127.0.0.1/" ,RickyMorty
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252483
 #EXTINF:-1 group-title="011" tvg-id="68b88712e777774982269ce9" tvg-logo="https://images.pluto.tv/channels/68b88712e777774982269ce9/colorLogoPNG_1759784097851.png" ,Tastemade Viajes
 https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/hls/channel/68b88712e777774982269ce9/master.m3u8?advertisingId=&appName=web&appVersion=8.1.0&app_name=web&clientDeviceType=0&clientID=89c5695a-b837-11f1-a931-000d3a303cc4&clientModelNumber=1.0.0&country=MX&deviceDNT=false&deviceId=89c5695a-b837-11f1-a931-000d3a303cc4&deviceLat=19.4300&deviceLon=-99.1000&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=133.0.0&marketingRegion=VE&serverSideAds=false&sessionID=89cf3127-b837-11f1-befc-0aeeb2ac3260&sid=89cf3127-b837-11f1-befc-0aeeb2ac3260&userId=&jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVlMjk0MDJjLTM2NjItNDdhYS04NzZiLTdjMmRhZDllZDZiOSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI4OWNmMzEyNy1iODM3LTExZjEtYmVmYy0wYWVlYjJhYzMyNjAiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiTWV4aWNvIENpdHkiLCJwb3N0YWxDb2RlIjoiMTU1MzAiLCJjb3VudHJ5IjoiTVgiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IlZFIiwiZGV2aWNlTGF0IjoxOS40MzAwMDAzMDUxNzU3OCwiZGV2aWNlTG9uIjotOTkuMDk5OTk4NDc0MTIxMSwicHJlZmVycmVkTGFuZ3VhZ2UiOiJlbiIsImRldmljZVR5cGUiOiJ3ZWIiLCJkZXZpY2VWZXJzaW9uIjoiMTMzLjAuMCIsImRldmljZU1ha2UiOiJjaHJvbWUiLCJkZXZpY2VNb2RlbCI6IndlYiIsImFwcE5hbWUiOiJ3ZWIiLCJhcHBWZXJzaW9uIjoiOC4xLjAiLCJjbGllbnRJRCI6Ijg5YzU2OTVhLWI4MzctMTFmMS1hOTMxLTAwMGQzYTMwM2NjNCIsImNtQXVkaWVuY2VJRCI6IiIsImlzQ2xpZW50RE5UIjpmYWxzZSwidXNlcklEIjoiIiwibG9nTGV2ZWwiOiJERUZBVUxUIiwidGltZVpvbmUiOiJBbWVyaWNhL01leGljb19DaXR5Iiwic2VydmVyU2lkZUFkcyI6ZmFsc2UsImUyZUJlYWNvbnMiOmZhbHNlLCJmZWF0dXJlcyI6eyJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6Ijg5YzU2OTVhLWI4MzctMTFmMS1hOTMxLTAwMGQzYTMwM2NjNCIsImZ3VmNJRDJDb3BwYSI6Ijg5YzU2OTVhLWI4MzctMTFmMS1hOTMxLTAwMGQzYTMwM2NjNCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiODljNTY5NWEtYjgzNy0xMWYxLWE5MzEtMDAwZDNhMzAzY2M0IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSIsIl9md18zUF9VSUQiOiJJREw6QXVac29uSmVEbWsyLTJRVEkzNkJROTBsVU9abmZ0VV9Vb1k4UzRBYWhBdWFYRTBVTGJRbU80S1dBNkFsbnFXekZBSkJZcWRycmRFM0hmRnYteFVRQklmRklGN0tWaUZzRTVDN01jX0I5SnNrNHdwYTdodlpVZ2laRnhFSUs1VVFPWkwxaTlsQURacmhSQVJxYnJudFk0MTA2VWVITE84TzNyalNTRzVhbThncGk5VFFOVzdWd0pGQnpERzc1S3dlMDNmUjRXbmg2MFFXeTdyR1I0ZERuWXJWTzZlbTFLdnRKNENlV3h0R1BRb3FVMTFzMlZwOVdBZXk5dHZtVF9wMy1tdDEyNjdoQ0NtU3FZN3BDMWtUeHVFZUlraU92WV92eGVpbmJJZ3AwLWN6YnhzaGR2YnkyTGQtZFZYZDB6RE1yTUFWQUhtc2RfMlc2SW9Qa2lsdi1HVVRUNHViWWtVQjExTF9LQnBkT1EiLCJmbXNfcnVsZWlkIjoiMTAwMDksMTAwMTQsMTAwMTYsMTAwMTUsMTAwMjAsMTAwMjEsMTAwMjMsMTAwMDAsMTAwMTMifX0sImRybSI6eyJuYW1lIjoid2lkZXZpbmUiLCJsZXZlbCI6IkwzIn0sInNlc3Npb25TdGFydFRpbWUiOjE3OTAyNjg0MDk5OTYsImlzcyI6ImJvb3QucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpWRTpPRGxqTlRZNU5XRXRZamd6TnkweE1XWXhMV0U1TXpFdE1EQXdaRE5oTXpBelkyTTAiLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzkwMzU0ODEwLCJpYXQiOjE3OTAyNjg0MTAsImp0aSI6IjBkZjBiODVkLTQ5MTUtNGZkYS1hZTRmLWRiY2ExNzNkNGJlMyJ9.8WlI4U_L4CY1QscsJ3nLHjtFPs0P_zEpd--Ul4b59Ak&quality=720p&deviceMake=chrome&deviceType=web&deviceModel=web&deviceVersion=133.0.0&architecture=x86_64&buildVersion=1.0.0&includeExtendedEvents=true&masterJWTPassthrough=true
 #EXTINF:-1 group-title="011" ,The Simpsons 24/7 Op1
@@ -191,20 +181,10 @@ http://xdplus.site:8880/live/NHWSZ/YVKFH/169822.ts
 https://jmp2.uk/plu-5e82bb378601b80007b4bd78.m3u8
 #EXTINF:-1 group-title="011" tvg-id="ESBC1700004PX" tvg-name="Trailers" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC1700004PX_20250715T004332SQUARE.png" ,Trailers
 https://jmp2.uk/stvp-ESBC1700004PX
-#EXTINF:-1 group-title="011" tvg-name="VolverAlFuturo" tvg-logo="http://127.0.0.1/" ,VolverAlFuturo
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252489
-#EXTINF:-1 group-title="012  VIP ipvpremium" tvg-name="AXN 4K." tvg-logo="http://daleplaypro.com:8080/images/7fe0178703327ca51c6d10e1bbe327fd.png" ,AXN 4K.
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/180021
-#EXTINF:-1 group-title="012  VIP ipvpremium" tvg-name="Cinemax 4K." tvg-logo="http://127.0.0.1/" ,Cinemax 4K.
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/180012
-#EXTINF:-1 group-title="012  VIP ipvpremium" tvg-name="HBO 2 4K." tvg-logo="http://127.0.0.1/" ,HBO 2 4K.
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/179984
 #EXTINF:-1 group-title="012  VIP ipvpremium" tvg-name="MLS MESSI" tvg-logo="https://cdn.freebiesupply.com/images/large/2x/mls-logo-png-transparent.png" ,MLS MESSI
 http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/585364.ts
 #EXTINF:-1 group-title="012  VIP ipvpremium" tvg-name="MLS MESSI Pro" tvg-logo="https://cdn.freebiesupply.com/images/large/2x/mls-logo-png-transparent.png" ,MLS MESSI Pro
 http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/585369.ts
-#EXTINF:-1 group-title="012  VIP ipvpremium" tvg-name="UNIVERSAL CHANNEL 4K." tvg-logo="http://127.0.0.1/" ,UNIVERSAL CHANNEL 4K.
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/179957
 #EXTINF:-1 group-title="2 ar01" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGINoCyWiG_cw9svuACXtn-SXfyLZhTNFX3g&usqp=CAU" ,*   IU TV HD
 https://imagenuniversaltv.net:3771/hybrid/play.m3u8?DVR0
 #EXTINF:-1 group-title="2 ar01" ,*  CLASSIC +
@@ -241,6 +221,10 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208730/tracks-v1a1/mono.ts.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-208817/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="2 ar01" tvg-logo="https://gia.tv/streams/pptv/209909.png" ,* MAX Kids
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="2 ar01" tvg-logo="https://i.ibb.co/7xWLtr46/tecnologia-fondo-azul-abstracto-e-ilustracion-vector-concepto-alta-tecnologia-542898-707.png" ,* MAX Tv Movies
+https://tvstreaming.albpo.com/memfs/8d987761-7923-4532-a95d-20723ae95374_output_0.m3u8
+#EXTINF:-1 group-title="2 ar01" ,* MAX TvPe
+http://200.60.124.25:8000/play/a0pv/index.m3u8
 #EXTINF:-1 group-title="2 ar01" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_7L1-p-oZbKLAZ6nt83KLt2Z-FBplKuzJFH9phbFYvy7HKm93pXaN42wgrn7hpyXeEcgwI3i1hr88nMz0mZrhT6w4Ye-0qD5lEe-_sfo1-T8Cw-pR5Ts0KLPowqwCnN3CXsqDZnFqtfo/s1600/logo+estrenos_2.jpg" ,+ESTRENO 1
 https://sonicaargentina.com.ar/ARCHIVOS/pelicula1.mp4
 #EXTINF:-1 group-title="2 ar01" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_7L1-p-oZbKLAZ6nt83KLt2Z-FBplKuzJFH9phbFYvy7HKm93pXaN42wgrn7hpyXeEcgwI3i1hr88nMz0mZrhT6w4Ye-0qD5lEe-_sfo1-T8Cw-pR5Ts0KLPowqwCnN3CXsqDZnFqtfo/s1600/logo+estrenos_2.jpg" ,+ESTRENO 2
@@ -279,26 +263,6 @@ http://38.137.192.250:8000/play/cvmseries
 http://45.70.201.81:8000/play/a00z
 #EXTINF:-1 group-title="2 ar01" tvg-logo="https://sitelco.tv/img/canales/logos/65.webp" ,Avi Rewinds HD
 http://45.70.201.81:8000/play/a010
-#EXTINF:-1 group-title="2 ar01" ,Cine 2025
-http://m3u.tvcluboficial.com/free/oct/oct/1159.m3u8
-#EXTINF:-1 group-title="2 ar01" ,Cine Comedia
-http://m3u.tvcluboficial.com/free/oct/oct/161.m3u8
-#EXTINF:-1 group-title="2 ar01" ,Cine Comedia 1 HD
-http://m3u.tvcluboficial.com/free/oct/oct/162.m3u8
-#EXTINF:-1 group-title="2 ar01" ,Cine Ficcion/Fantasia 2
-http://m3u.tvcluboficial.com/free/oct/oct/166.m3u8
-#EXTINF:-1 group-title="2 ar01" ,Cine Ficcion/Fantasia 2 HD
-http://m3u.tvcluboficial.com/free/oct/oct/167.m3u8
-#EXTINF:-1 group-title="2 ar01" ,Cine Ficcion/Fantasia HD
-http://m3u.tvcluboficial.com/free/oct/oct/168.m3u8
-#EXTINF:-1 group-title="2 ar01" ,Cine Romance
-http://m3u.tvcluboficial.com/free/oct/oct/178.m3u8
-#EXTINF:-1 group-title="2 ar01" ,Cine Romance HD
-http://m3u.tvcluboficial.com/free/oct/oct/179.m3u8
-#EXTINF:-1 group-title="2 ar01" ,cine2
-https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8
-#EXTINF:-1 group-title="2 ar01" ,cine3
-https://cloud2.streaminglivehd.com:1936/8026/8026/playlist.m3u8
 #EXTINF:-1 group-title="2 ar01" tvg-logo="https://mediaplan.com.gt/wp-content/uploads/2021/02/cinefamiliar.png" ,CINEFAMILIAR HD
 http://191.97.49.82:8001/play/a00s/index.m3u8
 #EXTINF:-1 group-title="2 ar01" tvg-logo="https://mediaplan.com.gt/wp-content/uploads/2021/02/cinehispano.png" ,CINEHISPANO HD
@@ -337,6 +301,10 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 11.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.166 Safari/537.36
 #EXTINF:-1 group-title="2 ar01" tvg-id="ENT Movies" tvg-logo="https://www.chiletvapp.com/panel/uploads/mobile_6af63afcc97cb.png" ,ENT Movies
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="2 ar01" tvg-logo="https://i.ibb.co/q3mftBF7/HD-wallpaper-ios-14-ipados-dark-red-and-black-stock-abstract-1.png" ,MOVIEFLIX
+https://183.giatvcdn.com/ssh101/ssh101/montegrandetv/chunks.m3u8
+#EXTINF:-1 group-title="2 ar01" tvg-logo="https://i.ibb.co/tPY671yt/HD-wallpaper-ios-14-ipados-dark-red-and-black-stock-abstract-3.png" ,MOVIEFLIX SERIES
+https://183.giatvcdn.com/giatvplayout7/giatv-212443/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="2 ar01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png" ,Paramount HD
 http://181.224.200.5:2277/play/a0df/index.m3u8
 #EXTINF:-1 group-title="2 ar01" tvg-id="Paramount+ Acción" tvg-name="Paramount+ Acción" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ea/Paramount%2B_logo.png" ,Paramount+ Acción
@@ -359,10 +327,6 @@ http://216.244.158.194:8000/play/a0uv/index.m3u8
 http://216.244.158.194:8000/play/a0uw/index.m3u8
 #EXTINF:-1 group-title="2 ar01" ,WARZONE
 http://45.70.201.81:8000/play/a00v/index.m3u8
-#EXTINF:-1 group-title="2 ar01.1" ,* ACTION PRIME
-http://216.244.158.194:8000/play/a0ux/index.m3u8
-#EXTINF:-1 group-title="2 ar01.1" ,* LEJANO OESTE
-http://216.244.158.194:8000/play/a0tj/index.m3u8
 #EXTINF:-1 group-title="2 ar01.1" ,AVI_CINE
 http://45.70.201.81:8000/play/a00z/index.m3u8
 #EXTINF:-1 group-title="2 ar01.1" ,AVI_REWIND
@@ -397,10 +361,6 @@ https://183.giatvcdn.com/ssh101/ssh101/ipersonica/playlist.m3u8
 http://216.244.158.194:8000/play/a0u4/index.m3u8
 #EXTINF:-1 group-title="2 ar01.1" tvg-logo="https://i.ibb.co/twwhpNg7/1768151365360.png" ,MIX TV BOLIVIA
 https://183.giatvcdn.com/giatv/giatv-neogogoplaymix/neogogoplaymix/playlist.m3u8
-#EXTINF:-1 group-title="2 ar01.1" tvg-logo="https://i.ibb.co/q3mftBF7/HD-wallpaper-ios-14-ipados-dark-red-and-black-stock-abstract-1.png" ,MOVIEFLIX
-https://183.giatvcdn.com/ssh101/ssh101/montegrandetv/chunks.m3u8
-#EXTINF:-1 group-title="2 ar01.1" tvg-logo="https://i.ibb.co/tPY671yt/HD-wallpaper-ios-14-ipados-dark-red-and-black-stock-abstract-3.png" ,MOVIEFLIX SERIES
-https://183.giatvcdn.com/giatvplayout7/giatv-212443/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="2 ar01.1" tvg-logo="https://i.ibb.co/nMfXKRY7/file-00000000e454820ea6ec23736d49c485.png" ,RESTELLI TV
 https://183.giatvcdn.com/giatvplayout7/giatv-208744/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="2 ar01.1" ,Sony HD
@@ -583,10 +543,10 @@ http://m3u.tvcluboficial.com/free/oct/oct/152.m3u8
 http://m3u.tvcluboficial.com/free/oct/oct/160.m3u8
 #EXTINF:-1 group-title="2 ar01.3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQur1JiT0TL356cfvYRYQ0KIVtiIy6_xHz23JmQKdanqNaKbE02oQ4c-fI&s=10" ,CINE ESTRELLA TV
 https://aegis-cloudfront-1.tubi.video/e1921b21-6cd6-4b21-bb46-832cbb74485c/playlistR1080P.m3u8
-#EXTINF:-1 group-title="2 ar01.3" tvg-logo="https://timnetworks.tv/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-09-at-8.04.23-PM.jpeg" ,CINE FAMILIAR
-http://181.78.8.199:8000/play/a09p/index.m3u8
 #EXTINF:-1 group-title="2 ar01.3" ,CINE FAMILIAR
 http://181.78.12.119:16123/play/ch52/index.m3u8
+#EXTINF:-1 group-title="2 ar01.3" tvg-logo="https://timnetworks.tv/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-09-at-8.04.23-PM.jpeg" ,CINE FAMILIAR
+http://181.78.8.199:8000/play/a09p/index.m3u8
 #EXTINF:-1 group-title="2 ar01.3" ,CINE FAMILIAR HD
 http://138.99.179.64:8000/play/a017/index.m3u8
 #EXTINF:-1 group-title="2 ar01.3" ,Cine Friki (1080p)
@@ -1225,44 +1185,6 @@ http://xdplus.site:8880/live/NHWSZ/YVKFH/169807.ts
 http://xdplus.site:8880/live/NHWSZ/YVKFH/107879.ts
 #EXTINF:-1 group-title="24/7 IV" tvg-name="24/7 | ZOEY 101" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/247tv_bolivia.png" ,24/7 | ZOEY 101
 http://xdplus.site:8880/live/NHWSZ/YVKFH/531672.ts
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 Barry" tvg-logo="https://m.media-amazon.com/images/M/MV5BNDY5NzNlMWItMmFiYy00NjU1LWFhYTAtOWNhYjI2NDViNTZmXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_FMjpg_UX1000_.jpg" ,24/7 Barry
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471728
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 Cobra kai" tvg-logo="https://m.media-amazon.com/images/M/MV5BYTI3NjcxNjctNzZhZS00NjQwLTg4NDEtMmQzOGJiYTUwNWFjXkEyXkFqcGdeQXVyOTA5NzQ0MDQ@._V1_.jpg" ,24/7 Cobra kai
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471585
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 Dickinson" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTczZjc1NzctNmNlNy00ZWJkLThjOTUtNDkyMWMyNGYzYTgwXkEyXkFqcGdeQXVyNjU2ODM5MjU@._V1_FMjpg_UX1000_.jpg" ,24/7 Dickinson
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471570
-#EXTINF:-1 group-title="24/7 V" tvg-name="ElEquipoA" tvg-logo="http://127.0.0.1/" ,24/7 ElEquipoA
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252471
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 Euphoria (S)" tvg-logo="https://m.media-amazon.com/images/M/MV5BMDMzZDkyNzEtYTY5Ni00NzlhLWI4MzUtY2UzNjNmMjI1YzIzXkEyXkFqcGdeQXVyMDM2NDM2MQ@@._V1_FMjpg_UX1000_.jpg" ,24/7 Euphoria (S)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471723
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 Foundation" tvg-logo="https://m.media-amazon.com/images/M/MV5BODgxNTExNjktN2VmNS00MWM0LWI3ZjYtNjlhZGIyYTM0YjM0XkEyXkFqcGdeQXVyMTUzMTg2ODkz._V1_FMjpg_UX1000_.jpg" ,24/7 Foundation
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471572
-#EXTINF:-1 group-title="24/7 V" tvg-name="Futurama" tvg-logo="https://www.themoviedb.org/t/p/w94_and_h141_bestv2/tiPTf3JY4x6aM2cYM1s4esWCiH1.jpg" ,24/7 Futurama
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252200
-#EXTINF:-1 group-title="24/7 V" tvg-name="Hanna Barbera" tvg-logo="https://www.themoviedb.org/t/p/w94_and_h141_bestv2/sanSoQeO0TZMi4cg30EWVg2CnCV.jpg" ,24/7 Hanna Barbera
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252306
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 Juego de tronos (S)" tvg-logo="https://m.media-amazon.com/images/M/MV5BN2IzYzBiOTQtNGZmMi00NDI5LTgxMzMtN2EzZjA1NjhlOGMxXkEyXkFqcGdeQXVyNjAwNDUxODI@._V1_FMjpg_UX1000_.jpg" ,24/7 Juego de tronos (S)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471724
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 La casa de papel" tvg-logo="https://m.media-amazon.com/images/M/MV5BODI0ZTljYTMtODQ1NC00NmI0LTk1YWUtN2FlNDM1MDExMDlhXkEyXkFqcGdeQXVyMTM0NTUzNDIy._V1_FMjpg_UX1000_.jpg" ,24/7 La casa de papel
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471579
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 Ozark" tvg-logo="https://m.media-amazon.com/images/M/MV5BZDUxMWNlMTUtYTljZS00MTE0LTlkYjktOTU1ODZjYzBhMTk0XkEyXkFqcGdeQXVyMTEyMjM2NDc2._V1_FMjpg_UX1000_.jpg" ,24/7 Ozark
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471586
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 Servant" tvg-logo="https://m.media-amazon.com/images/M/MV5BNDNiOWE4Y2YtMDZiOS00OGFlLWIyN2QtYjA0MmFlOWY0NDRkXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_FMjpg_UX1000_.jpg" ,24/7 Servant
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471573
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 SPARTACUS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ONYxsAZjXsC_ZbVRNxWOnrY9jidhW9W6EQ&usqp=CAU" ,24/7 SPARTACUS
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471132
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 Stranger Things" tvg-logo="https://m.media-amazon.com/images/M/MV5BYjI1YjMzYmYtNjIyYy00ZGM2LTlmNzEtY2UxNjQ3OTU1NTM0XkEyXkFqcGdeQXVyMTcxMzgzMjkx._V1_.jpg" ,24/7 Stranger Things
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471578
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 Succesion" tvg-logo="https://m.media-amazon.com/images/M/MV5BODY5YjA3ZDgtM2EwYy00ZGVmLWFhNWItMTMxMWRkMWFiOTlkXkEyXkFqcGdeQXVyMTMzNDExODE5._V1_FMjpg_UX1000_.jpg" ,24/7 Succesion
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471725
-#EXTINF:-1 group-title="24/7 V" tvg-name="24/7 Ted lasso" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTdmZjBjZjQtY2JiNS00Y2ZlLTg2NzgtMjUzMGY2OTVmOWJiXkEyXkFqcGdeQXVyMDM2NDM2MQ@@._V1_FMjpg_UX1000_.jpg" ,24/7 Ted lasso
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/471569
-#EXTINF:-1 group-title="24/7 V" tvg-name="Super Agente 86" tvg-logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT81GOw_gKHKahMA3DcsqR_FSSgZjh8QP1gm9Yf8aVwyNuFg-MV" ,Super Agente 86
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252437
-#EXTINF:-1 group-title="24/7 V" tvg-name="Super Agente 86 2" tvg-logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT81GOw_gKHKahMA3DcsqR_FSSgZjh8QP1gm9Yf8aVwyNuFg-MV" ,Super Agente 86 2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252436
-#EXTINF:-1 group-title="24/7 V" tvg-name="Super Agente 86 3" tvg-logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT81GOw_gKHKahMA3DcsqR_FSSgZjh8QP1gm9Yf8aVwyNuFg-MV" ,Super Agente 86 3
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252435
 #EXTINF:-1 group-title="3 AR02 Pluto ar" tvg-id="5dfcde52d28b09000a42d7a2" tvg-name="Pluto TV A La Mexicana" tvg-logo="https://images.pluto.tv/channels/5dfcde52d28b09000a42d7a2/colorLogoPNG.png" ,Pluto AR Cine A La Mexicana
 https://jmp2.uk/plu-5dfcde52d28b09000a42d7a2.m3u8
 #EXTINF:-1 group-title="3 AR02 Pluto ar" tvg-id="5dcb62e63d4d8f0009f36881" tvg-name="Pluto TV Cine Acción" tvg-logo="https://images.pluto.tv/channels/5dcb62e63d4d8f0009f36881/colorLogoPNG_1760378798093.png" ,Pluto AR Cine Acción
@@ -1607,116 +1529,6 @@ http://200.50.155.180:8010/play/a0h0l/index.m3u8
 http://200.50.155.180:8010/play/a0h0t/index.m3u8
 #EXTINF:-1 group-title="ARG Astra" ,Warner TV HD
 http://200.50.155.180:8010/play/a0gq/index.m3u8
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="A24" tvg-logo="http://sinlimitestv.com:8080/images/d762a84017a1f4a320e419bdf77261ee.png" ,A24
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167909
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="A24  ʜᴅ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_T246MMRs8f0eT4jtwWWOlXUOuUNIGPYT5AJEzprrvA&s=10" ,A24  ʜᴅ
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546278
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="A24  ꜱᴅ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_T246MMRs8f0eT4jtwWWOlXUOuUNIGPYT5AJEzprrvA&s=10" ,A24  ꜱᴅ
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546277
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="A24 HD" tvg-logo="http://sinlimitestv.com:8080/images/fb51bcfe82b3adb272dd1a7d2b34ef18.png" ,A24 HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167910
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="AMERICA  ꜱᴅ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0fgLDmFN8t0LWvb7rkI6ZCCiRJWEQheswpg&usqp=CAU" ,AMERICA  ꜱᴅ
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546249
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="AMERICA FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0fgLDmFN8t0LWvb7rkI6ZCCiRJWEQheswpg&usqp=CAU" ,AMERICA FHD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546251
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="America TV HD" tvg-logo="http://sinlimitestv.com:8080/images/ba317b1243d0a63d60661cbe6e4549a1.png" ,America TV HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167912
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="AMERICA TV HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0fgLDmFN8t0LWvb7rkI6ZCCiRJWEQheswpg&usqp=CAU" ,AMERICA TV HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546250
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="AR l VOLVER HD" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_ky2Var5cUn9XL8XMG36xGv7TgIlunPgl01BD66X7H--M8=s900-c-k-c0x00ffffff-no-rj" ,AR l VOLVER HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546269
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="ARGENTINA: CANAL 13  HD" tvg-logo="https://i.ibb.co/cgZ49Nj/Sin-t-tulo-1.png" ,ARGENTINA: CANAL 13  HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167968
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="ARGENTINISIMA HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSme3KO2n4jP4MV4eW2pFgxXKCr4wirNrpQg&usqp=CAU" ,ARGENTINISIMA HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546259
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="ARGENTINISIMA SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSme3KO2n4jP4MV4eW2pFgxXKCr4wirNrpQg&usqp=CAU" ,ARGENTINISIMA SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546260
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="C5N FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhvEHUTKugnqQz7G_9UHyVDuyf_wGYWdQblw&usqp=CAU" ,C5N FHD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546261
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="C5N HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhvEHUTKugnqQz7G_9UHyVDuyf_wGYWdQblw&usqp=CAU" ,C5N HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546279
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="Canal 13 .." tvg-logo="https://directostv.teleame.com/wp-content/uploads/2019/11/Canal-13-Mexico-en-vivo-Online.png" ,Canal 13 ..
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167918
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="CANAL 13 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEUxd6vjCPiTZWnhGdbdAMoqNTZGbzvCHO1A&usqp=CAU" ,CANAL 13 FHD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546266
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="CANAL 13 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEUxd6vjCPiTZWnhGdbdAMoqNTZGbzvCHO1A&usqp=CAU" ,CANAL 13 HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546267
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="CANAL 13 HD ¹" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEUxd6vjCPiTZWnhGdbdAMoqNTZGbzvCHO1A&usqp=CAU" ,CANAL 13 HD ¹
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546265
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="CANAL 26 NOTICIAS HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShxTPhW_bp7ia83Wwb8ZtN0sE-dqon-Uuj6w&usqp=CAU" ,CANAL 26 NOTICIAS HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546283
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="CANAL 26 NOTICIAS SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShxTPhW_bp7ia83Wwb8ZtN0sE-dqon-Uuj6w&usqp=CAU" ,CANAL 26 NOTICIAS SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546282
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="Canal 4 Jujuy" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-4-Jujuy-en-vivo-Online.png" ,Canal 4 Jujuy
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167922
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="Canal lNFANTIL" tvg-logo="https://i.ytimg.com/vi/_5lIJyObc0w/maxresdefault.jpg?" ,Canal lNFANTIL
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546272
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="CINE AR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Cine.Ar_logo.svg/1280px-Cine.Ar_logo.svg.png" ,CINE AR
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167928
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="CINE AR HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPXa_7GTAh9OpM1yylM2IdMsQOh3jeJ8e0XA&usqp=CAU" ,CINE AR HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546281
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="CIUDAD MAGAZINE HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0-o6s4OgcMxwPQtbZu9jpnF4uG99P11vehg&usqp=CAU" ,CIUDAD MAGAZINE HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546284
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="EL GARAGE TV HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRL_0iZ7hJH2d4qbdZ73r_qkKqe8ws4rNkLg&usqp=CAU" ,EL GARAGE TV HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546263
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="El Nueve FHD" tvg-logo="http://sinlimitestv.com:8080/images/9cc61507de91b7e195073da470eb6ec7.png" ,El Nueve FHD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167932
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="EL NUEVE FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmX8tjoTHylcaDD3_48yzo6Nzx50MjRojLPA&usqp=CAU" ,EL NUEVE FHD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546254
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="EL NUEVE HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmX8tjoTHylcaDD3_48yzo6Nzx50MjRojLPA&usqp=CAU" ,EL NUEVE HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546253
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="EL NUEVE SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmX8tjoTHylcaDD3_48yzo6Nzx50MjRojLPA&usqp=CAU" ,EL NUEVE SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546252
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="EL NUEVE SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmX8tjoTHylcaDD3_48yzo6Nzx50MjRojLPA&usqp=CAU" ,EL NUEVE SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546287
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="El trece FHD (E)" tvg-logo="http://sinlimitestv.com:8080/images/YyQdAYPeejf0q8rbS3LPxJeDj088fi8JMuKCu4GmZEpTtP4qPuY61jSgsQl-JYhE_GQP3n5jwWhAYT8kMh5UWA.png" ,El trece FHD (E)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167934
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="EL TRECE INTERNACIONAL (E)" tvg-logo="http://sinlimitestv.com:8080/images/YyQdAYPeejf0q8rbS3LPxAZ5K3AKILQnkP0-ass7yc-TKjaC7jOqjXtnW2QwNegFX-0lFeua94NQdj7GRQUIXQ.png" ,EL TRECE INTERNACIONAL (E)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167936
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="ESPN 2 HD(E)" tvg-logo="http://sinlimitestv.com:8080/images/d89497a234c05474d3643c7066c1fa85.png" ,ESPN 2 HD(E)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167938
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="ESPN 3 HD(E)" tvg-logo="http://sinlimitestv.com:8080/images/00f7a3fc3591fc6ffe3a4158f17a8e2b.png" ,ESPN 3 HD(E)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167940
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="FOX SPORTS 1 HD" tvg-logo="http://sinlimitestv.com:8080/images/72a65ce068befa3d9edf31043302f2d0.png" ,FOX SPORTS 1 HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167942
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="FOX SPORTS 3 HD" tvg-logo="http://sinlimitestv.com:8080/images/ed0a369d2ef89c6f954408c2acab73e3.png" ,FOX SPORTS 3 HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167944
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="FOX SPORTS PREMIUM FHD" tvg-logo="http://sinlimitestv.com:8080/images/VfzTRWG57OhSwIK1XvZ2hyG7du2o7EvbLbDPMxdC-R7cIhnMSlIwWnZWZzNISVDqTJau4HlY5-LIEYQZJH0aIA.png" ,FOX SPORTS PREMIUM FHD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167945
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="LN+" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH8f5raMcEwss9lSlka2g6ppZPj2EnFlJwIw&usqp=CAU" ,LN+
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546271
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="NOTICIAS TN SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkeFcQtno1fsHYYXHfJDWiBL1fOKmYBjMPVw&usqp=CAU" ,NOTICIAS TN SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546264
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="TELEFE" tvg-logo="http://sinlimitestv.com:8080/images/YyQdAYPeejf0q8rbS3LPxJeDj088fi8JMuKCu4GmZEppWrONMCYl6jeKCgTjXoO2o1Xk7EVC-CVI97kM8JuUpA.png" ,TELEFE
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167954
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="TELEFE FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlUMa6b30HJG6XO79tuoAQ959n0gEh6oSg-A&usqp=CAU" ,TELEFE FHD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546257
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="TELEFE HD .." tvg-logo="http://sinlimitestv.com:8080/images/YyQdAYPeejf0q8rbS3LPxJeDj088fi8JMuKCu4GmZEppWrONMCYl6jeKCgTjXoO2o1Xk7EVC-CVI97kM8JuUpA.png" ,TELEFE HD ..
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167955
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="TELEFE HD ²" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlUMa6b30HJG6XO79tuoAQ959n0gEh6oSg-A&usqp=CAU" ,TELEFE HD ²
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546256
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="TELEFE HD ¹" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlUMa6b30HJG6XO79tuoAQ959n0gEh6oSg-A&usqp=CAU" ,TELEFE HD ¹
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546255
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="Telefe Rosario" tvg-logo="http://sinlimitestv.com:8080/images/YyQdAYPeejf0q8rbS3LPxJeDj088fi8JMuKCu4GmZEppWrONMCYl6jeKCgTjXoO2o1Xk7EVC-CVI97kM8JuUpA.png" ,Telefe Rosario
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167956
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="Telemax HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpm9gebQm0ncjH8Oe9S3sX69ShIc7W4Ky7cA&usqp=CAU" ,Telemax HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546273
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="Telemax sd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpm9gebQm0ncjH8Oe9S3sX69ShIc7W4Ky7cA&usqp=CAU" ,Telemax sd
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546262
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="TN NOTICIAS" tvg-logo="http://sinlimitestv.com:8080/images/edfc4c15d81b0157912cdcb65580345c.png" ,TN NOTICIAS
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167961
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="TNT SPORTS FDH" tvg-logo="http://sinlimitestv.com:8080/images/a3c8e288f18b6cb0e60eb5c3b16e4ca4.png" ,TNT SPORTS FDH
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167962
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="TNT SPORTS FHD" tvg-logo="http://sinlimitestv.com:8080/images/9f27721c5adba678bb39a3f4e0f3821c.png" ,TNT SPORTS FHD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167963
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="TNT SPORTS SD" tvg-logo="http://sinlimitestv.com:8080/images/a3c8e288f18b6cb0e60eb5c3b16e4ca4.png" ,TNT SPORTS SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167965
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="TV PUBLICA FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6qM7GfDTvfBO-q63HLUW-QsbNWXiZEwqhkw&usqp=CAU" ,TV PUBLICA FHD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546276
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="TV PUBLICA HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6qM7GfDTvfBO-q63HLUW-QsbNWXiZEwqhkw&usqp=CAU" ,TV PUBLICA HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/546268
-#EXTINF:-1 group-title="ARG iptvpremium" tvg-name="TYC SPORTS LOCAL sd." tvg-logo="http://sinlimitestv.com:8080/images/YyQdAYPeejf0q8rbS3LPxEv0e4WvNjcRdDTGLcoWkE-9Y5Y4M2E4QXWqJw_4KVWApof278HhG_UCTTwBh-eYtQ.png" ,TYC SPORTS LOCAL sd.
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167966
 #EXTINF:-1 group-title="ARG nousplayer" tvg-id="epg_4.A24.ar" tvg-name="ARG │ A24" tvg-logo="https://nousplayer.io:443/images/2ea344dfb585623368662fe0a92793f4e9d859d9.png" ,ARG │ A24
 https://nousplayer.io:443/channel/soytrico/lolita214/1155831.ts
 #EXTINF:-1 group-title="ARG nousplayer" tvg-id="epg_4.A24.ar" tvg-name="ARG │ A24 ᴴᴰ" tvg-logo="https://nousplayer.io:443/images/2ea344dfb585623368662fe0a92793f4e9d859d9.png" ,ARG │ A24 ᴴᴰ
@@ -1983,148 +1795,6 @@ http://38.3.162.3:18009/play/a04v/index.m3u8
 http://38.3.162.3:18009/play/a0c3/index.m3u8
 #EXTINF:-1 group-title="Cable2" ,Warner
 http://38.3.162.3:18009/play/a0dx/index.m3u8
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="A&E HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfiwhgsBSyN1Kczfe3ozRN8p6C3pUtLHJQjw&usqp=CAU" ,A&E HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167062
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="A&E HD ." tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/640px-A%26E_Network_logo.svg.png" ,A&E HD .
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167063
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="A3TRES SERIES SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Z_469KN0uiIKaaRfwbz5mRH9_CsvlAzl-urVAo3tc8LQrRKouyVsoR-X&s=10" ,A3TRES SERIES SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167064
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="AMC HD OP1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQSVuCnHwvChO0ycmGi9lv_JR2N1Z2tVSjKA&usqp=CAU" ,AMC HD OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167500
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="AMC HD OP2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQSVuCnHwvChO0ycmGi9lv_JR2N1Z2tVSjKA&usqp=CAU" ,AMC HD OP2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167501
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="AMC HD OP3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQSVuCnHwvChO0ycmGi9lv_JR2N1Z2tVSjKA&usqp=CAU" ,AMC HD OP3
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167502
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="AXN FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhbrpiAlrmhKpPa6N9c-SOGRbsbUCyWUgiVWrGTbvIWGrq_nhB4iRUg24&s=10" ,AXN FHD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167065
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="AXN SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhbrpiAlrmhKpPa6N9c-SOGRbsbUCyWUgiVWrGTbvIWGrq_nhB4iRUg24&s=10" ,AXN SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167067
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="CINECANAL HD OP1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4jbNClsXVFw1bvo-elLFx2O8ZCVBqNAc5-sRWm4eO_U0o-70h3S2QX4o&s=10" ,CINECANAL HD OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167504
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="CINECANAL HD OP2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4jbNClsXVFw1bvo-elLFx2O8ZCVBqNAc5-sRWm4eO_U0o-70h3S2QX4o&s=10" ,CINECANAL HD OP2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167505
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="CINEMAX HD OP1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cinemax_%28Yellow%29.svg/1200px-Cinemax_%28Yellow%29.svg.png" ,CINEMAX HD OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167506
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="CINEMAX HD OP2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cinemax_%28Yellow%29.svg/1200px-Cinemax_%28Yellow%29.svg.png" ,CINEMAX HD OP2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167507
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="CLARO CINEMA HD" tvg-logo="https://s3.us-east-1.amazonaws.com/forofms.na/gallery/category_7/large.gallery_5692_7_22692.png.e5fe062660250e2df713bdb2d0a8c40b.png" ,CLARO CINEMA HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167553
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="DE PELICULA CLASICO" tvg-logo="https://seeklogo.com/images/D/de-pelicula-clasico-logo-46D9FD1838-seeklogo.com.png" ,DE PELICULA CLASICO
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167509
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="DE PELICULA PLUS HD" tvg-logo="https://static.wikia.nocookie.net/tvcable/images/1/10/DPelicula_Plus_2021.png/revision/latest?cb=20220130181115&path-prefix=es" ,DE PELICULA PLUS HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167508
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="FX HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn439WcA4h20CdjBXJ1uJQ9jTkQ16swhTi23tg1HTKHPNgEdEqEpk7nR-M&s=10" ,FX HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167070
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="FX sD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn439WcA4h20CdjBXJ1uJQ9jTkQ16swhTi23tg1HTKHPNgEdEqEpk7nR-M&s=10" ,FX sD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167069
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="GOLDEN EDGE HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Golden_Edge_Logo_2020.png" ,GOLDEN EDGE HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167514
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="GOLDEN HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Canal_Golden_logo.svg/800px-Canal_Golden_logo.svg.png" ,GOLDEN HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167513
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="GOLDEN HD" tvg-logo="http://fanc.tmsimg.com/assets/s50709_ll_h3_aa.png" ,GOLDEN HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167554
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="GOLDEN PLUS HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-cjRqI-RLYU0o-ihw86uRYR_Or0kfLupIag&usqp=CAU" ,GOLDEN PLUS HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167512
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="GOLDEN PREMIER HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ93lEDSyvSkd1PcnOfNwrRb3cpFeUb0jvNbA&usqp=CAU" ,GOLDEN PREMIER HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167511
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="HBO 1 HD 720" tvg-logo="http://fanc.tmsimg.com/assets/s12288_ll_h3_aa.png" ,HBO 1 HD 720
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167551
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="HBO 2 HD OP1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ5Db-JR08KL2zEMKm05aUbD6IUXfBHPxrkna-q6HSaiMwIsR1k7mPxu0&s=10" ,HBO 2 HD OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167518
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="HBO 2 HD OP2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ5Db-JR08KL2zEMKm05aUbD6IUXfBHPxrkna-q6HSaiMwIsR1k7mPxu0&s=10" ,HBO 2 HD OP2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167519
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="HBO 2 HD OP3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ5Db-JR08KL2zEMKm05aUbD6IUXfBHPxrkna-q6HSaiMwIsR1k7mPxu0&s=10" ,HBO 2 HD OP3
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167520
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="HBO FAMILY OP1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSK3QYifO2foKOJwLxw1OkD07FV9uKzNROCA&usqp=CAU" ,HBO FAMILY OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167523
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="HBO FAMILY OP2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSK3QYifO2foKOJwLxw1OkD07FV9uKzNROCA&usqp=CAU" ,HBO FAMILY OP2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167524
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="HBO HD OP1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVKppEKPuDr-bobpz_-SiKgqkUs2iVsNx8JHGkHQAIJO6rZR6fGLF430pc&s=10" ,HBO HD OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167516
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="HBO HD OP2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVKppEKPuDr-bobpz_-SiKgqkUs2iVsNx8JHGkHQAIJO6rZR6fGLF430pc&s=10" ,HBO HD OP2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167517
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="HBO PLUS OP1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMymOEOfkCVIFC1QRHWKbiVPcI2NVZQQOAs8AzpgtrgCGSWAMjxpdG-LI&s=10" ,HBO PLUS OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167521
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="HBO PLUS OP2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMymOEOfkCVIFC1QRHWKbiVPcI2NVZQQOAs8AzpgtrgCGSWAMjxpdG-LI&s=10" ,HBO PLUS OP2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167522
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="HBO XTREME HD" tvg-logo="http://fanc.tmsimg.com/assets/s80211_ll_h3_ab.png" ,HBO XTREME HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167552
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="HBO XTREME OP1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ46wnj2rvotPr8_EOe_ndL-WOTCtSuVVbxaHcBScmc5NSZFEmUi4xbWAI&s=10" ,HBO XTREME OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167526
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="PARAMOUNT OP1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh02V2X6MR3LSkUAGLwFdYNbdWhFeCae1umzy3GbYLsk72K5Kw5SXJ3W4x&s=10" ,PARAMOUNT OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167529
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="PARAMOUNT OP2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh02V2X6MR3LSkUAGLwFdYNbdWhFeCae1umzy3GbYLsk72K5Kw5SXJ3W4x&s=10" ,PARAMOUNT OP2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167531
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="SONY HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Sony_Pictures_Television_logo.svg/722px-Sony_Pictures_Television_logo.svg.png" ,SONY HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167088
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="SONY HD ." tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH0Oec0zXJJ3KMXynQHbvKllYgE1BdM1KrRpSPxBWYKQE88eXEAq5PGYmL&s=10" ,SONY HD .
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167071
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="SONY MOVIES HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/1200px-Sony_Movies_Logo.svg.png" ,SONY MOVIES HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167549
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="SONY SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH0Oec0zXJJ3KMXynQHbvKllYgE1BdM1KrRpSPxBWYKQE88eXEAq5PGYmL&s=10" ,SONY SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167072
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="SONY SD" tvg-logo="https://i.ibb.co/CnMyrP2/Sin-t-tulo-1.png" ,SONY SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167087
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="SPACE HD OP1" tvg-logo="https://i.pinimg.com/originals/d6/6b/b5/d66bb576495837a6336a136895c0ee31.png" ,SPACE HD OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167532
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="SPACE HD OP2" tvg-logo="https://i.pinimg.com/originals/d6/6b/b5/d66bb576495837a6336a136895c0ee31.png" ,SPACE HD OP2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167533
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="SPACE HD OP3" tvg-logo="https://i.pinimg.com/originals/d6/6b/b5/d66bb576495837a6336a136895c0ee31.png" ,SPACE HD OP3
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167534
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="STAR CHANNEL .hd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQyyEUu-HZZv3jGN6Vqaiq_BaiJLDmslP-nMVKDT1JYtD03Wf5eGhAfQre&s=10" ,STAR CHANNEL .hd
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167073
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="STAR CHANNEL HD" tvg-logo="https://i.blogs.es/f4fa98/star-channel-llega-a-mexico/840_560.jpg" ,STAR CHANNEL HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167090
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="STAR CHANNEL HD OP2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQyyEUu-HZZv3jGN6Vqaiq_BaiJLDmslP-nMVKDT1JYtD03Wf5eGhAfQre&s=10" ,STAR CHANNEL HD OP2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167074
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="STAR CHANNEL HD." tvg-logo="https://i.blogs.es/f4fa98/star-channel-llega-a-mexico/840_560.jpg" ,STAR CHANNEL HD.
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167089
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="STARZ ENCORE WEST" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/Encore_Westerns.png" ,STARZ ENCORE WEST
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/532727
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="STUDIO UNIVERSAL HD OP1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Logo_Studio_Universal.svg/1200px-Logo_Studio_Universal.svg.png" ,STUDIO UNIVERSAL HD OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167535
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="STUDIO UNIVERSAL HD OP2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Logo_Studio_Universal.svg/1200px-Logo_Studio_Universal.svg.png" ,STUDIO UNIVERSAL HD OP2
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167537
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="SyFy HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Syfy.svg/1024px-Syfy.svg.png" ,SyFy HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167076
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="SYFY SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Syfy.svg/1024px-Syfy.svg.png" ,SYFY SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167077
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="TCM SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1200px-TCM_Latam_logo.svg.png" ,TCM SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167538
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="TNT HD OP1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTowgml2yWO3BAOJNqCVZh-chJPpEs4-ui44CTE4Zy3WcE2PrLsTUquRP6&s=10" ,TNT HD OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167539
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="TNT HD OP2." tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTowgml2yWO3BAOJNqCVZh-chJPpEs4-ui44CTE4Zy3WcE2PrLsTUquRP6&s=10" ,TNT HD OP2.
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167540
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="TNT HD OP3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTowgml2yWO3BAOJNqCVZh-chJPpEs4-ui44CTE4Zy3WcE2PrLsTUquRP6&s=10" ,TNT HD OP3
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167541
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="TNT NOVELAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVL82cJunEZHo7OTWgG5l4z16H37LSQehsqA&usqp=CAU" ,TNT NOVELAS
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/214394
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="TNT SERIES  FHD.." tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS412_DLemKjbNR286Bqh-5--md7yWlo7F9sw&usqp=CAU" ,TNT SERIES  FHD..
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/1909
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="TNT SERIES HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/86/TNT_Series.png" ,TNT SERIES HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167078
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="TNT SERIES OP1" tvg-logo="https://static.wikia.nocookie.net/wiki-de-rick-morty/images/8/86/TNT_Series.png/revision/latest?cb=20210422033049&path-prefix=es" ,TNT SERIES OP1
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167542
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="TNT SERIES SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" ,TNT SERIES SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167079
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="TRUTV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3e/TruTV_logo_2014.png" ,TRUTV HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167080
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="UNIVERSAL  HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/1200px-Universal_TV_logo.svg.png" ,UNIVERSAL  HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167092
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="UNIVERSAL CHANNEL  HD." tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Universal_Pictures_logo.svg/2418px-Universal_Pictures_logo.svg.png" ,UNIVERSAL CHANNEL  HD.
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167081
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="UNIVERSAL CINEMA  HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-gidrSh4NcDiUuGjlcjXgNT2TOllL0YV8llJdvvLCVFjK3EXeTQjBG7c&s=10" ,UNIVERSAL CINEMA  HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/1926
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="UNIVERSAL sD." tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Universal_Pictures_logo.svg/2418px-Universal_Pictures_logo.svg.png" ,UNIVERSAL sD.
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167091
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="UNIVERSAL TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/1200px-Universal_TV_logo.svg.png" ,UNIVERSAL TV HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167082
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="WARNER HD" tvg-logo="https://yt3.googleusercontent.com/tMceiGWO_JBkkoTW5j-IForqlTLgAvQCFS37Q6rM6k8WDOmazKwR8iwsMjqihljp1-LtPwrZbg=s900-c-k-c0x00ffffff-no-rj" ,WARNER HD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167084
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="WARNER HD MX" tvg-logo="http://fanc.tmsimg.com/assets/s16213_ll_h3_ab.png" ,WARNER HD MX
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167086
-#EXTINF:-1 group-title="CINE iptvpremium" tvg-name="WARNER SD" tvg-logo="https://yt3.googleusercontent.com/tMceiGWO_JBkkoTW5j-IForqlTLgAvQCFS37Q6rM6k8WDOmazKwR8iwsMjqihljp1-LtPwrZbg=s900-c-k-c0x00ffffff-no-rj" ,WARNER SD
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/167083
 #EXTINF:-1 group-title="CINE LATINO" tvg-name="FHD:Cinema 01 PPV" ,FHD:Cinema 01 PPV
 http://23.153.217.158:8080/963106051tv/i6789pxan/11987
 #EXTINF:-1 group-title="CINE LATINO" tvg-name="FHD:Cinema 02 PPV" ,FHD:Cinema 02 PPV
@@ -2611,190 +2281,6 @@ http://xdplus.site:8880/live/NHWSZ/YVKFH/198741.ts
 http://xdplus.site:8880/live/NHWSZ/YVKFH/184477.ts
 #EXTINF:-1 group-title="CINE PREMIUM xdplus" tvg-id="syfy.mexico.mx" tvg-name="CINE | USA NETWORK" tvg-logo="https://i0.wp.com/www.jentel.mx/wp-content/uploads/2023/08/usa-network-logo-e1692825940934.png?fit=750%2C399&ssl=1" ,CINE | USA NETWORK
 http://xdplus.site:8880/live/NHWSZ/YVKFH/54240.ts
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Apple (01)" tvg-logo="https://1000marcas.net/wp-content/uploads/2022/02/Apple-TV-logo.png" ,Apple (01)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252381
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Apple (02)" tvg-logo="https://1000marcas.net/wp-content/uploads/2022/02/Apple-TV-logo.png" ,Apple (02)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252382
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Apple (03)" tvg-logo="https://1000marcas.net/wp-content/uploads/2022/02/Apple-TV-logo.png" ,Apple (03)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252383
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Apple (04)" tvg-logo="https://1000marcas.net/wp-content/uploads/2022/02/Apple-TV-logo.png" ,Apple (04)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252384
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Apple (05)" tvg-logo="https://1000marcas.net/wp-content/uploads/2022/02/Apple-TV-logo.png" ,Apple (05)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252385
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Apple (06)" tvg-logo="https://1000marcas.net/wp-content/uploads/2022/02/Apple-TV-logo.png" ,Apple (06)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252386
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Apple (07)" tvg-logo="https://1000marcas.net/wp-content/uploads/2022/02/Apple-TV-logo.png" ,Apple (07)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252387
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Apple (08)" tvg-logo="https://1000marcas.net/wp-content/uploads/2022/02/Apple-TV-logo.png" ,Apple (08)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252388
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Apple (09)" tvg-logo="https://1000marcas.net/wp-content/uploads/2022/02/Apple-TV-logo.png" ,Apple (09)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252389
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Apple (10)" tvg-logo="https://1000marcas.net/wp-content/uploads/2022/02/Apple-TV-logo.png" ,Apple (10)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252390
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Apple (11)" tvg-logo="https://1000marcas.net/wp-content/uploads/2022/02/Apple-TV-logo.png" ,Apple (11)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252391
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 01" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 01
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469968
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 02" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 02
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469969
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 03" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 03
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469970
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 04" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 04
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469971
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 05" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 05
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469972
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 06" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 06
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469973
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 07" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 07
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469974
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 08" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 08
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469975
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 09" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 09
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469976
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 10" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 10
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469977
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 11" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 11
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469978
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 12" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 12
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469979
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 13" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 13
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469980
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 14" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 14
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469981
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 15" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 15
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469982
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Cinema 16" tvg-logo="https://png.pngtree.com/element_our/png/20181119/cinema-vector-illustration-png_242108.jpg" ,Cinema 16
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/469983
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Comedia 01" tvg-logo="https://www.totalmobile.co.uk/wp-content/uploads/2022/04/24_7_shift_working.jpg" ,Comedia 01
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/445468
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Comedia 02" tvg-logo="https://www.totalmobile.co.uk/wp-content/uploads/2022/04/24_7_shift_working.jpg" ,Comedia 02
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/445469
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Comedia 03" tvg-logo="https://www.totalmobile.co.uk/wp-content/uploads/2022/04/24_7_shift_working.jpg" ,Comedia 03
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/445470
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Comedia 04" tvg-logo="https://www.totalmobile.co.uk/wp-content/uploads/2022/04/24_7_shift_working.jpg" ,Comedia 04
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/445471
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Comedia 05" tvg-logo="https://www.totalmobile.co.uk/wp-content/uploads/2022/04/24_7_shift_working.jpg" ,Comedia 05
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/445472
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Comedia 06" tvg-logo="https://www.totalmobile.co.uk/wp-content/uploads/2022/04/24_7_shift_working.jpg" ,Comedia 06
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/445473
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Comedia 07" tvg-logo="https://www.totalmobile.co.uk/wp-content/uploads/2022/04/24_7_shift_working.jpg" ,Comedia 07
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/445474
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Comedia 08" tvg-logo="https://www.totalmobile.co.uk/wp-content/uploads/2022/04/24_7_shift_working.jpg" ,Comedia 08
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/445475
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Comedia 09" tvg-logo="https://www.totalmobile.co.uk/wp-content/uploads/2022/04/24_7_shift_working.jpg" ,Comedia 09
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/445476
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Comedia 10" tvg-logo="https://www.totalmobile.co.uk/wp-content/uploads/2022/04/24_7_shift_working.jpg" ,Comedia 10
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/445477
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (01)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (01)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252274
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (02)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (02)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252281
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (03)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (03)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252282
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (04)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (04)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252283
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (05)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (05)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252284
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (06)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (06)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252285
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (07)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (07)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252286
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (08)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (08)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252287
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (09)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (09)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252288
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (10)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (10)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252275
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (11)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (11)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252276
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (12)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (12)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252277
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (13)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (13)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252278
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (14)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (14)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252279
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="HBO (15)" tvg-logo="https://www.eleconomista.com.mx/__export/1538085553657/sites/eleconomista/img/2018/09/27/2018-09-27t200340z_783565163_rc1fb8a9e780_rtrmadp_3_boxing-hbo.jpg_673822677.jpg" ,HBO (15)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252280
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (01)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (01)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252220
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (02)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (02)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252221
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (03)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (03)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252222
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (04)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (04)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252223
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (05)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (05)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252224
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (06)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (06)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252225
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (07)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (07)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252226
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (08)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (08)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252227
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (09)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (09)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252228
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (10)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (10)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252229
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (11)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (11)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252230
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (12)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (12)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252231
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (13)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (13)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252232
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (14)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (14)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252233
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Netflix (15)" tvg-logo="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg" ,Netflix (15)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252234
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (01)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (01)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252203
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (02)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (02)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252210
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (03)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (03)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252211
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (04)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (04)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252212
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (05)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (05)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252213
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (06)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (06)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252214
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (07)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (07)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252215
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (08)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (08)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252216
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (09)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (09)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252217
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (10)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (10)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252204
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (11)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (11)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252205
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (12)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (12)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252206
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (13)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (13)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252207
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (14)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (14)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252208
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Películas 2023 (15)" tvg-logo="https://www.infobae.com/new-resizer/sCPB8wXf8SAXw5_fWmNqxRFtTCc=/992x1323/filters:format(webp):quality(85)/cloudfront-us-east-1.images.arcpublishing.com/infobae/O64KAKWHNRHMDLOQX74ROHGFC4.jpg" ,Películas 2023 (15)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/252209
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Romance(01)" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2017/10/24-7-Canal-de-Noticias-Neuquen-en-vivo-Online.png?resize=696%2C392&ssl=1" ,Romance(01)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/265536
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Romance(02)" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2017/10/24-7-Canal-de-Noticias-Neuquen-en-vivo-Online.png?resize=696%2C392&ssl=1" ,Romance(02)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/265537
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Romance(03)" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2017/10/24-7-Canal-de-Noticias-Neuquen-en-vivo-Online.png?resize=696%2C392&ssl=1" ,Romance(03)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/265538
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Romance(04)" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2017/10/24-7-Canal-de-Noticias-Neuquen-en-vivo-Online.png?resize=696%2C392&ssl=1" ,Romance(04)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/265539
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Romance(05)" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2017/10/24-7-Canal-de-Noticias-Neuquen-en-vivo-Online.png?resize=696%2C392&ssl=1" ,Romance(05)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/265540
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Romance(06)" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2017/10/24-7-Canal-de-Noticias-Neuquen-en-vivo-Online.png?resize=696%2C392&ssl=1" ,Romance(06)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/265541
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Romance(07)" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2017/10/24-7-Canal-de-Noticias-Neuquen-en-vivo-Online.png?resize=696%2C392&ssl=1" ,Romance(07)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/265542
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Romance(08)" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2017/10/24-7-Canal-de-Noticias-Neuquen-en-vivo-Online.png?resize=696%2C392&ssl=1" ,Romance(08)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/265543
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Romance(09)" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2017/10/24-7-Canal-de-Noticias-Neuquen-en-vivo-Online.png?resize=696%2C392&ssl=1" ,Romance(09)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/265544
-#EXTINF:-1 group-title="CINEMA iptvpremium" tvg-name="Romance(10)" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2017/10/24-7-Canal-de-Noticias-Neuquen-en-vivo-Online.png?resize=696%2C392&ssl=1" ,Romance(10)
-http://iptvpremium.ink:55577/Kevin4466/Kevin4466ddd/265545
 #EXTINF:-1 group-title="CINEMA VIP" tvg-name="CINEMA VIP 01 HD" tvg-logo="https://i.ibb.co/NKZzzvB/dos-butacas-rojas-brillantes-del-cine-cubo-de-papel-con-palomitas-en-asiento-icono-asunto-industria.jpg" ,CINEMA VIP 01 HD
 http://xdplus.site:8880/live/NHWSZ/YVKFH/618051.ts
 #EXTINF:-1 group-title="CINEMA VIP" tvg-name="CINEMA VIP 02 HD" tvg-logo="https://i.ibb.co/NKZzzvB/dos-butacas-rojas-brillantes-del-cine-cubo-de-papel-con-palomitas-en-asiento-icono-asunto-industria.jpg" ,CINEMA VIP 02 HD
@@ -3159,6 +2645,22 @@ http://45.172.92.111:8000/play/a03a/index.m3u8
 https://streaming01.mikrolive.tv/bayrestv/live/chunklist_w963757112.m3u8
 #EXTINF:-1 group-title="z" ,canaleta
 https://canaletaplus.com:3922/hybrid/play.m3u8
+#EXTINF:-1 group-title="z" ,Cine 2025
+http://m3u.tvcluboficial.com/free/oct/oct/1159.m3u8
+#EXTINF:-1 group-title="z" ,Cine Comedia
+http://m3u.tvcluboficial.com/free/oct/oct/161.m3u8
+#EXTINF:-1 group-title="z" ,Cine Comedia 1 HD
+http://m3u.tvcluboficial.com/free/oct/oct/162.m3u8
+#EXTINF:-1 group-title="z" ,Cine Ficcion/Fantasia 2
+http://m3u.tvcluboficial.com/free/oct/oct/166.m3u8
+#EXTINF:-1 group-title="z" ,Cine Ficcion/Fantasia 2 HD
+http://m3u.tvcluboficial.com/free/oct/oct/167.m3u8
+#EXTINF:-1 group-title="z" ,Cine Ficcion/Fantasia HD
+http://m3u.tvcluboficial.com/free/oct/oct/168.m3u8
+#EXTINF:-1 group-title="z" ,Cine Romance
+http://m3u.tvcluboficial.com/free/oct/oct/178.m3u8
+#EXTINF:-1 group-title="z" ,Cine Romance HD
+http://m3u.tvcluboficial.com/free/oct/oct/179.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://i.ytimg.com/vi/bNYoAEREWks/maxresdefault.jpg" ,CINE SONY
 https://a-cdn.klowdtv.com:443/live1/cine_720p/chunks.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/01/amc-western-canal.jpg?x=480&quality=80" ,CINE WESTERN
@@ -3169,6 +2671,10 @@ http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/1298509.ts
 http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/1298510.ts
 #EXTINF:-1 group-title="z" tvg-id="Cine Western.es" tvg-name="CINE WESTERN SD" ,CINE WESTERN SD
 http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/1298511.ts
+#EXTINF:-1 group-title="z" ,cine2
+https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8
+#EXTINF:-1 group-title="z" ,cine3
+https://cloud2.streaminglivehd.com:1936/8026/8026/playlist.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://i.ytimg.com/vi/bNYoAEREWks/maxresdefault.jpg" ,CINESONY
 https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
 #EXTINF:-1 group-title="z" ,CLASSIC WESTERN
@@ -3196,27 +2702,29 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/m
 #EXTINF:-1 group-title="z" ,ENT_Family
 https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="z" ,FMH FAMILY
+http://190.60.39.220:8000/play/a01v/index.m3u8
+#EXTINF:-1 group-title="z" ,FMH FAMILY
 http://38.210.3.64:8090/play/a0gj/index.m3u8
 #EXTINF:-1 group-title="z" ,FMH Family
 http://45.181.120.147:9800/play/080/index.m3u8?hl
 #EXTINF:-1 group-title="z" ,FMH Family
 http://45.186.254.75:8000/play/a07l/index.m3u8
-#EXTINF:-1 group-title="z" ,FMH Family
-http://64.76.53.91:9002/play/a003
-#EXTINF:-1 group-title="z" ,FMH FAMILY
-http://190.60.39.220:8000/play/a01v/index.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://vumbnail.com/698405945.jpg" ,FMH FAMILY
 http://45.186.254.75:8000/play/a07l/index.m3u8
+#EXTINF:-1 group-title="z" ,FMH Family
+http://64.76.53.91:9002/play/a003
+#EXTINF:-1 group-title="z" ,FMH KIDS
+http://190.60.39.220:8000/play/a01w/index.m3u8
 #EXTINF:-1 group-title="z" ,FMH KIDS
 http://38.210.3.64:8090/play/a0gk/index.m3u8
 #EXTINF:-1 group-title="z" ,FMH Kids
 http://64.76.53.91:9002/play/a005
-#EXTINF:-1 group-title="z" ,FMH KIDS
-http://190.60.39.220:8000/play/a01w/index.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://vumbnail.com/677522013.jpg" ,FMH MOVIE
 http://45.186.254.75:8000/play/a07j/index.m3u8
 #EXTINF:-1 group-title="z" ,FMH Movies
 http://181.78.8.199:8000/play/a06u/index.m3u8
+#EXTINF:-1 group-title="z" ,FMH MOVIES
+http://190.60.39.220:8000/play/a01y/index.m3u8
 #EXTINF:-1 group-title="z" ,FMH MOVIES
 http://38.210.3.64:8090/play/a0gl/index.m3u8
 #EXTINF:-1 group-title="z" ,FMH Movies
@@ -3225,8 +2733,6 @@ http://45.172.92.111:8000/play/a038/index.m3u8
 http://45.186.254.75:8000/play/a07j/index.m3u8
 #EXTINF:-1 group-title="z" ,FMH Movies
 http://64.76.53.91:9002/play/a008
-#EXTINF:-1 group-title="z" ,FMH MOVIES
-http://190.60.39.220:8000/play/a01y/index.m3u8
 #EXTINF:-1 group-title="z" ,FREE TV ACCION
 http://38.210.3.64:8090/play/a0p9/index.m3u8
 #EXTINF:-1 group-title="z" ,Imagen TV RD

@@ -17,17 +17,15 @@ https://jmp2.uk/stvp-ES2300005G7
 http://38.190.100.202:8000/play/a06f/index.m3u8
 #EXTINF:-1 group-title="011" tvg-id="*Western 4" tvg-name="*Western 4" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR24kOmnDjALZzm7IJAGYHIotW6-iohk8F314bB2EdEWqi3rbSdq-_yIDk&s=10" ,*Western 04
 http://38.210.105.10:8000/play/a0bn/index.m3u8
-#EXTINF:-1 group-title="011" tvg-id="*Western 5" tvg-name="*Western 5" ,*Western 05
-http://38.7.195.44:8000/play/a0bt
+#EXTINF:-1 group-title="011" tvg-id="*Western 05" tvg-name="*Western 05" ,*Western 05
+http://38.210.105.10:8000/play/a0aw/index.m3u8
 #EXTINF:-1 group-title="011" tvg-id="*Western 6" tvg-name="*Western 6" tvg-logo="https://fmh.la/img/logo_farwest.png" ,*Western 06
 http://201.186.41.99:8001/play/a06l/index.m3u8
 #EXTINF:-1 group-title="011" tvg-id="*Western 7" tvg-name="*Western 7" tvg-logo="https://amcnetworks.es/wp-content/uploads/2026/02/AMCWESTERN_COLOR-1.png" ,*Western 07
 http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/1296814.ts
 #EXTINF:-1 group-title="011" tvg-id="*Western 8" tvg-name="*Western 8" ,*Western 08
 http://190.108.93.156:1234/play/nbyt/index.m3u8
-#EXTINF:-1 group-title="011" tvg-id="*Western 9" tvg-name="*Western 9" ,*Western 09
-http://216.244.158.194:8000/play/a0tj/index.m3u8
-#EXTINF:-1 group-title="011" tvg-id="*Western 10" tvg-name="*Western 10" ,*Western 10
+#EXTINF:-1 group-title="011" tvg-id="*Western 09" tvg-name="*Western 09" ,*Western 09
 http://216.244.158.194:8000/play/a0ux/index.m3u8
 #EXTINF:-1 group-title="011" ,+Anime Animash HD
 http://38.7.195.44:8000/play/a0ce
@@ -161,6 +159,12 @@ http://190.60.39.221:8000/play/a05m
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1 group-title="011" ,Red Bull Tv Op2
 http://190.110.96.238:8000/play/a061/index.m3u8
+#EXTINF:-1 group-title="011" tvg-logo="https://i.ibb.co/kV3GzXqn/Logo-Sony-One-Cinema.png" ,Sony One Cinema
+https://55a8e146e2a14a0288735149357b44c0.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneCinema/playlist.m3u8
+#EXTINF:-1 group-title="011" tvg-logo="https://i.ibb.co/PvmppwTV/Logo-Sony-One-Exitos.png" ,Sony One Exitos
+https://240d7025e5434cb687148fff33611a9c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-832-ES-SONYONEXITOS-LG_ES/playlist.m3u8
+#EXTINF:-1 group-title="011" tvg-logo="https://i.ibb.co/Mn2K6Km/Logo-Sony-Canal-Novelas.png" ,Sony One Novelas
+https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneNovelas/playlist.m3u8
 #EXTINF:-1 group-title="011" tvg-id="68b88712e777774982269ce9" tvg-logo="https://images.pluto.tv/channels/68b88712e777774982269ce9/colorLogoPNG_1759784097851.png" ,Tastemade Viajes
 https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/hls/channel/68b88712e777774982269ce9/master.m3u8?advertisingId=&appName=web&appVersion=8.1.0&app_name=web&clientDeviceType=0&clientID=89c5695a-b837-11f1-a931-000d3a303cc4&clientModelNumber=1.0.0&country=MX&deviceDNT=false&deviceId=89c5695a-b837-11f1-a931-000d3a303cc4&deviceLat=19.4300&deviceLon=-99.1000&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=133.0.0&marketingRegion=VE&serverSideAds=false&sessionID=89cf3127-b837-11f1-befc-0aeeb2ac3260&sid=89cf3127-b837-11f1-befc-0aeeb2ac3260&userId=&jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVlMjk0MDJjLTM2NjItNDdhYS04NzZiLTdjMmRhZDllZDZiOSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI4OWNmMzEyNy1iODM3LTExZjEtYmVmYy0wYWVlYjJhYzMyNjAiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiTWV4aWNvIENpdHkiLCJwb3N0YWxDb2RlIjoiMTU1MzAiLCJjb3VudHJ5IjoiTVgiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IlZFIiwiZGV2aWNlTGF0IjoxOS40MzAwMDAzMDUxNzU3OCwiZGV2aWNlTG9uIjotOTkuMDk5OTk4NDc0MTIxMSwicHJlZmVycmVkTGFuZ3VhZ2UiOiJlbiIsImRldmljZVR5cGUiOiJ3ZWIiLCJkZXZpY2VWZXJzaW9uIjoiMTMzLjAuMCIsImRldmljZU1ha2UiOiJjaHJvbWUiLCJkZXZpY2VNb2RlbCI6IndlYiIsImFwcE5hbWUiOiJ3ZWIiLCJhcHBWZXJzaW9uIjoiOC4xLjAiLCJjbGllbnRJRCI6Ijg5YzU2OTVhLWI4MzctMTFmMS1hOTMxLTAwMGQzYTMwM2NjNCIsImNtQXVkaWVuY2VJRCI6IiIsImlzQ2xpZW50RE5UIjpmYWxzZSwidXNlcklEIjoiIiwibG9nTGV2ZWwiOiJERUZBVUxUIiwidGltZVpvbmUiOiJBbWVyaWNhL01leGljb19DaXR5Iiwic2VydmVyU2lkZUFkcyI6ZmFsc2UsImUyZUJlYWNvbnMiOmZhbHNlLCJmZWF0dXJlcyI6eyJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6Ijg5YzU2OTVhLWI4MzctMTFmMS1hOTMxLTAwMGQzYTMwM2NjNCIsImZ3VmNJRDJDb3BwYSI6Ijg5YzU2OTVhLWI4MzctMTFmMS1hOTMxLTAwMGQzYTMwM2NjNCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiODljNTY5NWEtYjgzNy0xMWYxLWE5MzEtMDAwZDNhMzAzY2M0IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSIsIl9md18zUF9VSUQiOiJJREw6QXVac29uSmVEbWsyLTJRVEkzNkJROTBsVU9abmZ0VV9Vb1k4UzRBYWhBdWFYRTBVTGJRbU80S1dBNkFsbnFXekZBSkJZcWRycmRFM0hmRnYteFVRQklmRklGN0tWaUZzRTVDN01jX0I5SnNrNHdwYTdodlpVZ2laRnhFSUs1VVFPWkwxaTlsQURacmhSQVJxYnJudFk0MTA2VWVITE84TzNyalNTRzVhbThncGk5VFFOVzdWd0pGQnpERzc1S3dlMDNmUjRXbmg2MFFXeTdyR1I0ZERuWXJWTzZlbTFLdnRKNENlV3h0R1BRb3FVMTFzMlZwOVdBZXk5dHZtVF9wMy1tdDEyNjdoQ0NtU3FZN3BDMWtUeHVFZUlraU92WV92eGVpbmJJZ3AwLWN6YnhzaGR2YnkyTGQtZFZYZDB6RE1yTUFWQUhtc2RfMlc2SW9Qa2lsdi1HVVRUNHViWWtVQjExTF9LQnBkT1EiLCJmbXNfcnVsZWlkIjoiMTAwMDksMTAwMTQsMTAwMTYsMTAwMTUsMTAwMjAsMTAwMjEsMTAwMjMsMTAwMDAsMTAwMTMifX0sImRybSI6eyJuYW1lIjoid2lkZXZpbmUiLCJsZXZlbCI6IkwzIn0sInNlc3Npb25TdGFydFRpbWUiOjE3OTAyNjg0MDk5OTYsImlzcyI6ImJvb3QucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpWRTpPRGxqTlRZNU5XRXRZamd6TnkweE1XWXhMV0U1TXpFdE1EQXdaRE5oTXpBelkyTTAiLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzkwMzU0ODEwLCJpYXQiOjE3OTAyNjg0MTAsImp0aSI6IjBkZjBiODVkLTQ5MTUtNGZkYS1hZTRmLWRiY2ExNzNkNGJlMyJ9.8WlI4U_L4CY1QscsJ3nLHjtFPs0P_zEpd--Ul4b59Ak&quality=720p&deviceMake=chrome&deviceType=web&deviceModel=web&deviceVersion=133.0.0&architecture=x86_64&buildVersion=1.0.0&includeExtendedEvents=true&masterJWTPassthrough=true
 #EXTINF:-1 group-title="011" ,The Simpsons 24/7 Op1
@@ -301,9 +305,9 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 11.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.166 Safari/537.36
 #EXTINF:-1 group-title="2 ar01" tvg-id="ENT Movies" tvg-logo="https://www.chiletvapp.com/panel/uploads/mobile_6af63afcc97cb.png" ,ENT Movies
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 group-title="2 ar01" tvg-logo="https://i.ibb.co/q3mftBF7/HD-wallpaper-ios-14-ipados-dark-red-and-black-stock-abstract-1.png" ,MOVIEFLIX
+#EXTINF:-1 group-title="2 ar01" tvg-logo="https://i.ibb.co/q3mftBF7/HD-wallpaper-ios-14-ipados-dark-red-and-black-stock-abstract-1.png" ,Movie Flix
 https://183.giatvcdn.com/ssh101/ssh101/montegrandetv/chunks.m3u8
-#EXTINF:-1 group-title="2 ar01" tvg-logo="https://i.ibb.co/tPY671yt/HD-wallpaper-ios-14-ipados-dark-red-and-black-stock-abstract-3.png" ,MOVIEFLIX SERIES
+#EXTINF:-1 group-title="2 ar01" tvg-logo="https://i.ibb.co/tPY671yt/HD-wallpaper-ios-14-ipados-dark-red-and-black-stock-abstract-3.png" ,Movie Flix Series
 https://183.giatvcdn.com/giatvplayout7/giatv-212443/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="2 ar01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png" ,Paramount HD
 http://181.224.200.5:2277/play/a0df/index.m3u8
@@ -2521,16 +2525,6 @@ http://190.110.96.238:8000/play/a06t/index.m3u8
 https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh_720.m3u8
 #EXTINF:-1 group-title="Rumtime" ,RUN:TIME
 https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://tinyurl.com/48xkysmd" ,*  MGTV Acción
-https://live20.bozztv.com/giatvplayout7/giatv-209163/playlist.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://tinyurl.com/mgtvcomedy" ,*  MGTV Comedy
-https://live20.bozztv.com/giatvplayout7/giatv-208730/playlist.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://tinyurl.com/4m768mja" ,*  MGTV Family
-https://live20.bozztv.com/giatvplayout7/giatv-208817/playlist.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://tinyurl.com/89bw22fh" ,*  MGTV Kids
-https://live20.bozztv.com/giatvplayout7/giatv-209909/playlist.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://tinyurl.com/33yu4yzs" ,*  MGTV Movies
-https://live20.bozztv.com/giatvplayout7/giatv-208138/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4VNckWlv1xsa57RF_QlbIPprebWPApnXMCb6oGCLAEhVh1ZGyjB_2Gw&s=10" ,* Box Cinema
 https://distrib.noisypeak.com/d/K9U16RORPWBMXX3B09JH/hls3/now,-1m/1.m3u8
 #EXTINF:-1 group-title="z" tvg-id="* ENT Channel" tvg-logo="https://cdn.phototourl.com/free/2026-04-19-c98a4dda-105a-438f-9ea2-ec59000de62d.png" ,* ENT Channel
@@ -2538,17 +2532,17 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks
 #EXTINF:-1 group-title="z" tvg-id="* ENT Family" tvg-logo="https://cdn.phototourl.com/free/2026-04-19-6f57f921-9009-4f58-a0a5-d3ab6f07b80d.png" ,* ENT Family
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://www.fmh.la/img/logo_family.png" ,* FMH  Family HD
-http://190.110.96.238:8000/play/a0cv/index.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://www.fmh.la/img/logo_family.png" ,* FMH  Family HD
 http://38.210.3.64:8090/play/a0gj/index.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://www.fmh.la/img/logo_kids.png" ,* FMH  Kids HD
-http://190.110.96.238:8000/play/a0cq/index.m3u8
+#EXTINF:-1 group-title="z" tvg-logo="https://www.fmh.la/img/logo_family.png" ,* FMH  Family HD
+http://190.110.96.238:8000/play/a0cv/index.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://www.fmh.la/img/logo_kids.png" ,* FMH  Kids HD
 http://38.210.3.64:8090/play/a0gk/index.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://www.fmh.la/img/logo_movies.png" ,* FMH  Movies HD
-http://190.110.96.238:8000/play/a0cu/index.m3u8
+#EXTINF:-1 group-title="z" tvg-logo="https://www.fmh.la/img/logo_kids.png" ,* FMH  Kids HD
+http://190.110.96.238:8000/play/a0cq/index.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://www.fmh.la/img/logo_movies.png" ,* FMH  Movies HD
 http://38.210.3.64:8090/play/a0gl/index.m3u8
+#EXTINF:-1 group-title="z" tvg-logo="https://www.fmh.la/img/logo_movies.png" ,* FMH  Movies HD
+http://190.110.96.238:8000/play/a0cu/index.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://fmh.la/img/logo_animotion2.png" ,* FMH Animotion
 http://190.110.96.238:8000/play/a0co/index.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://fmh.la/img/logo_atlas.png" ,* FMH Atlas
@@ -2561,16 +2555,6 @@ http://190.110.96.238:8000/play/a0i5/index.m3u8
 http://190.110.96.238:8000/play/a0cz/index.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://fmh.la/img/logo_rewind.png" ,* FMH Rewind
 http://190.110.96.238:8000/play/a0cw/index.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://gia.tv/streams/pptv/209163.png" ,* MAX 2
-https://live20.bozztv.com/giatvplayout7/giatv-209163/playlist.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://gia.tv/streams/pptv/208138.png" ,* MAX Cine
-https://live20.bozztv.com/giatvplayout7/giatv-208138/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://gia.tv/streams/pptv/208730.png" ,* MAX Comedy
-https://live20.bozztv.com/giatvplayout7/giatv-208730/playlist.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://gia.tv/streams/pptv/208817.png" ,* MAX Family
-https://live20.bozztv.com/giatvplayout7/giatv-208817/playlist.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://gia.tv/streams/pptv/209909.png" ,* MAX Kids
-https://live20.bozztv.com/giatvplayout7/giatv-209909/playlist.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://i.ibb.co/MDn5f3F/Logo-Grjngo.jpg" ,*Grjngo 1.1
 https://86ebcafef90e449fbb9439c196e7d149.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-es_GrjngoPeliculasDelOeste-1/playlist.m3u8
 #EXTINF:-1 group-title="z" ,*Western 2  HD 2
@@ -2591,22 +2575,8 @@ http://190.102.242.130:25461/live/familypower/1234567/149.m3u8
 http://190.102.242.130:25461/live/terrorpower/123456789/99.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://tinyurl.com/Cinewar1" ,+CINE WAR
 http://190.102.242.130:25461/live/cinrwarpower/123456789/190.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://static.wikia.nocookie.net/house/images/e/e5/House%2C_M.D._Season_7.jpg/revision/latest?cb=20251009033345" ,- Dr. House 24°7
-https://live20.bozztv.com/giatvplayout7/giatv-211979/playlist.m3u8
 #EXTINF:-1 group-title="z" tvg-id="El Mentalista" tvg-logo="https://static.wikia.nocookie.net/thementalist/images/9/96/El_mentalista.png/revision/latest?cb=20130111174359&path-prefix=es" ,- El Mentalista  24/7 Op1
 http://alfa.7057460.xyz:2095/Rubi1326/Gutierre2/16062
-#EXTINF:-1 group-title="z" tvg-name="24/7 - FUTURAMA" tvg-logo="https://nousplayer.io:443/images/49d136b373c740b887baa3d82b2099e22fb96b87.png" ,- Futurama
-https://nousplayer.io:443/channel/soytrico/lolita214/29407.ts
-#EXTINF:-1 group-title="z" ,- IMCU 24/7
-https://lbgo.bozztv.com/ssh101/ssh101/imcu/chunks.m3u8?lb_backend_hint=7
-#EXTINF:-1 group-title="z" tvg-logo="https://cdn.phototourl.com/free/2026-07-21-cc1d4e4d-57e2-4680-ace6-057ce5927cb5.png" ,- MARVEL & DC
-https://lbgo.bozztv.com/ssh101/ssh101/imcu/playlist.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://cdn.phototourl.com/free/2026-07-21-cc1d4e4d-57e2-4680-ace6-057ce5927cb5.png" ,- Marvel -24/7
-https://lbgo.bozztv.com/ssh101/ssh101/imcu/chunks.m3u8?lb_backend_hint=7
-#EXTINF:-1 group-title="z" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled/revision/latest/scale-to-width-down/284?cb=20200225033448&path-prefix=es" ,- Marvel STUDIO 2
-http://lbgo.bozztv.com/ssh101/ssh101/imcu/playlist.m3u8
-#EXTINF:-1 group-title="z" ,- Marvel2
-https://lbgo.bozztv.com/ssh101/ssh101/imcu/playlist.m3u8
 #EXTINF:-1 group-title="z" ,-# MX Drama
 http://190.110.96.238:8000/play/a0bn/index.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://sitelco.tv/img/canales/logos/63.webp" ,-# MX Prime
@@ -2621,18 +2591,8 @@ http://200.60.124.25:8000/play/a0kr/index.m3u8
 http://200.60.124.25:8000/play/a0ks/index.m3u8
 #EXTINF:-1 group-title="z" ,24/7 Game of Thrones 2
 http://redworld.pro:8880/@eder@zamora/axRLmPZgKyeA/526567
-#EXTINF:-1 group-title="z" tvg-id="Malcolm in the middle" tvg-logo="https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/8d84c5a2-5ae6-423c-bce4-a4236151a9cd/compose?format=webp&width=2560" ,24/7 Malcolm in the Middle
-#EXTVLCOPT:http-user-agent=iPhone
-#EXTINF:-1 group-title="z" tvg-id="Malcolm in the middle" tvg-logo="https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/8d84c5a2-5ae6-423c-bce4-a4236151a9cd/compose?format=webp&width=2560" ,24/7 Malcolm in the Middle
-http://alfa.7057460.xyz:2095/Rubi1326/Gutierre2/16056
 #EXTINF:-1 group-title="z" tvg-id="Malcolm in the middle" tvg-logo="https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/8d84c5a2-5ae6-423c-bce4-a4236151a9cd/compose?format=webp&width=2560" ,24/7 Malcolm in the middle 🇺🇸 (Op. 1)
 http://livetv-plus.com:8880/cTNCbGQ2WThlUFRwQ0dEc1k4ZlJBc3FWNnlZL3hrVERnVHlhSHd5dEtlQT0
-#EXTINF:-1 group-title="z" tvg-logo="https://w7.pngwing.com/pngs/789/635/png-transparent-homer-simpson-marge-simpson-bart-simpson-television-show-los-simpsons-television-text-cartoon.png" ,24/7 The Simpson  1
-https://live20.bozztv.com/akamaissh101/ssh101/simplat/chunks.m3u8
-#EXTINF:-1 group-title="z" tvg-id="320335" tvg-name="Los Simpson 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/98/The_Simpsons_yellow_logo.svg" ,24/7 The Simpson  2
-https://live20.bozztv.com/akamaissh101/ssh101/simptestnews/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 group-title="z" tvg-logo="https://w7.pngwing.com/pngs/771/352/png-transparent-the-simpsons-characters-illustration-homer-simpson-marge-simpson-maggie-simpson-lisa-simpson-bart-simpson-the-simpsons-text-cartoon-fictional-character.png" ,24/7 The Simpsons  #
-https://live20.bozztv.com/akamaissh101/ssh101/simptestnews/chunks.m3u8
 #EXTINF:-1 group-title="z" tvg-name="AMC WESTERN FHD" tvg-logo="https://amcnetworks.es/wp-content/uploads/2026/02/AMCWESTERN_COLOR-1.png" ,AMC WESTERN FHD
 http://39j3jjd3.upfebdm.xyz:80/play/FK79ANJ5EH/X3xfv6udENyD/1296813.ts
 #EXTINF:-1 group-title="z" tvg-id="LA 1 HD" tvg-name="AMC WESTERN SD" tvg-logo="https://amcnetworks.es/wp-content/uploads/2026/02/AMCWESTERN_COLOR-1.png" ,AMC WESTERN SD
@@ -2677,18 +2637,12 @@ https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8
 https://cloud2.streaminglivehd.com:1936/8026/8026/playlist.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://i.ytimg.com/vi/bNYoAEREWks/maxresdefault.jpg" ,CINESONY
 https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
-#EXTINF:-1 group-title="z" ,CLASSIC WESTERN
-http://38.7.195.44:8000/play/a0bu
 #EXTINF:-1 group-title="z" ,CLASSIC_+_MIC
 http://38.210.105.10:8000/play/a0au/index.m3u8
 #EXTINF:-1 group-title="z" ,CLASSIC_SERIES_MIC
 http://38.210.105.10:8000/play/a0at/index.m3u8
 #EXTINF:-1 group-title="z" ,CLASSIC_WESTERN_MIC
 http://38.210.105.10:8000/play/a0aw/index.m3u8
-#EXTINF:-1 group-title="z" ,cosmos tv
-http://138.59.227.20:8000/play/a0ek/index.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://static.wikia.nocookie.net/house/images/e/e5/House%2C_M.D._Season_7.jpg/revision/latest?cb=20251009033345" ,Dr. HOUSE 24°7
-https://live20.bozztv.com/giatvplayout7/giatv-211979/playlist.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://i.ibb.co/kgtj0hws/realistic-neon-lights-background-23-2148903052-4.png" ,ENT COMEDY
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://i.ibb.co/ZRyRDLjk/realistic-neon-lights-background-23-2148903052-1.png" ,ENT DRAMA
@@ -2721,16 +2675,16 @@ http://38.210.3.64:8090/play/a0gk/index.m3u8
 http://64.76.53.91:9002/play/a005
 #EXTINF:-1 group-title="z" tvg-logo="https://vumbnail.com/677522013.jpg" ,FMH MOVIE
 http://45.186.254.75:8000/play/a07j/index.m3u8
+#EXTINF:-1 group-title="z" ,FMH MOVIES
+http://190.60.39.220:8000/play/a01y/index.m3u8
 #EXTINF:-1 group-title="z" ,FMH Movies
 http://181.78.8.199:8000/play/a06u/index.m3u8
 #EXTINF:-1 group-title="z" ,FMH MOVIES
-http://190.60.39.220:8000/play/a01y/index.m3u8
-#EXTINF:-1 group-title="z" ,FMH MOVIES
 http://38.210.3.64:8090/play/a0gl/index.m3u8
 #EXTINF:-1 group-title="z" ,FMH Movies
-http://45.172.92.111:8000/play/a038/index.m3u8
-#EXTINF:-1 group-title="z" ,FMH Movies
 http://45.186.254.75:8000/play/a07j/index.m3u8
+#EXTINF:-1 group-title="z" ,FMH Movies
+http://45.172.92.111:8000/play/a038/index.m3u8
 #EXTINF:-1 group-title="z" ,FMH Movies
 http://64.76.53.91:9002/play/a008
 #EXTINF:-1 group-title="z" ,FREE TV ACCION
@@ -2738,29 +2692,21 @@ http://38.210.3.64:8090/play/a0p9/index.m3u8
 #EXTINF:-1 group-title="z" ,Imagen TV RD
 https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
 #EXTINF:-1 group-title="z" ,imagen universal
-https://imagenuniversaltv.net:3771/hybrid/play.m3u8
-#EXTINF:-1 group-title="z" ,imagen universal
 https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
+#EXTINF:-1 group-title="z" ,imagen universal
+https://imagenuniversaltv.net:3771/hybrid/play.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://i.ibb.co/rGHsn9Rh/file-00000000b124820e9015d373d7bf9af1.png" ,IPERSONICATV
 https://lbgo.bozztv.com/ssh101/ssh101/ipersonica/playlist.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://tinyurl.com/Max2fucsia" ,MAX 2
-https://lbgo.bozztv.com/ssh101/ssh101/max16/playlist.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://tinyurl.com/Postermax" ,MAX ANIME
 https://cdnlive.klicgo.net/maxanime/live/chunklist_w665322840_DVR.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://i.ibb.co/t0dGDFR/Polish-20260713-152652011-7.png" ,MAX CINE
-https://live20.bozztv.com/giatvplayout7/giatv-208138/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://tinyurl.com/Max2banner" ,MAX2
 https://live20.bozztv.com/giatvplayout7/giatv-209163/playlist.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://i.ibb.co/qFWgHyTq/Polish-20260713-152652011-5.png" ,MAXCINE COMEDY
-https://live20.bozztv.com/giatvplayout7/giatv-208730/playlist.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://i.ibb.co/kPNwRS2/Polish-20260713-152652011-4.png" ,MAXCINE FAMILY
 https://live20.bozztv.com/giatvplayout7/giatv-208817/playlist.m3u8
 #EXTINF:-1 group-title="z" ,melinkana
 https://v1.tustreaming.cl/melinkana/index.m3u8
 #EXTINF:-1 group-title="z" ,MixTV
 https://183.bozztv.com/giatv/giatv-neogogoplaymix/neogogoplaymix/playlist.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://i.ibb.co/q3mftBF7/HD-wallpaper-ios-14-ipados-dark-red-and-black-stock-abstract-1.png" ,MOVIEFLIX
-https://lbgo.bozztv.com/ssh101/ssh101/montegrandetv/playlist.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://i.ibb.co/q3mftBF7/HD-wallpaper-ios-14-ipados-dark-red-and-black-stock-abstract-1.png" ,MOVIEFLIX
 https://vs20.live.opencaster.com/montetv_49c0778f/index.m3u8
 #EXTINF:-1 group-title="z" ,ONTOUR
@@ -2779,28 +2725,20 @@ http://38.210.3.64:8090/play/a0p8/index.m3u8
 http://200.60.124.25:8000/play/a0mi/index.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://i.ibb.co/mCLdn5MR/Logo-Wow-Documentary.png" ,Wow Documentary HD
 https://lbgo.bozztv.com/ssh101/ssh101/wowdocumentary/playlist.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://i.ibb.co/gZvpC8b6/Photoroom-20250719-000750.png" ,WOW MOVIES
-https://live20.bozztv.com/akamaissh101/ssh101/wowchannelsd/chunks.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://i.ibb.co/HpCtLzy/logo-Wow-Movies.jpg" ,Wow Movies SD
 https://lbgo.bozztv.com/giatv/giatv-wowmovies/wowmovies/playlist.m3u8
-#EXTINF:-1 group-title="z" ,x ADULTOS
-http://200.115.120.1:8000/play/ca99/index.m3u8
 #EXTINF:-1 group-title="z" ,x PLAYBOY
 http://200.115.120.1:8000/play/ca97/index.m3u8
 #EXTINF:-1 group-title="z" ,x Playboy HD
 http://38.190.100.202:8000/play/a07r/index.m3u8
 #EXTINF:-1 group-title="z" ,x Venus
-http://200.37.201.35:8000/play/a0cl/index.m3u8
-#EXTINF:-1 group-title="z" ,x Venus
 http://38.190.100.202:8000/play/a07d/index.m3u8
+#EXTINF:-1 group-title="z" ,x Venus
+http://200.37.201.35:8000/play/a0cl/index.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://tinyurl.com/Postermax" ,XMEN
 https://live20.bozztv.com/giatvplayout7/giatv-210703/playlist.m3u8
-#EXTINF:-1 group-title="z" ,Xx BRAZZERS TV
-http://200.115.120.1:8000/play/ca98/index.m3u8
 #EXTINF:-1 group-title="z" ,Xx HUSTLER TV
 http://200.115.120.1:8000/play/ca96/index.m3u8
-#EXTINF:-1 group-title="z" tvg-logo="https://tinyurl.com/Ipersonica" ,✔️ Ipersonica TV
-https://lbgo.bozztv.com/ssh101/ssh101/ipersonica/playlist.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://cigars.roku.com/v1/contain/800x454/https%3A%2F%2Fimage.roku.com%2Fdeveloper_channels%2Fprod%2Ff7ce44d4b6d1e3239cf76b77a6eee5e43867cec3da80eb1c8b4f1bd2bd723174.jpg" ,✔️ ORBIT TV
 https://cnn.hostlagarto.com/orbittv/tracks-v1a1/index.m3u8
 #EXTINF:-1 group-title="z" tvg-logo="https://tinyurl.com/Unitelteve" ,✔️ UNITEL TV
